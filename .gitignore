@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node / local tooling
+node_modules/
+coverage/
+*.log
+
+# Local notes and exports
+notes-local/
+*.local.md
+
+
+
+
+
+
+
+
+
+
+
